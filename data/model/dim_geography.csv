@@ -1,0 +1,605 @@
+geography_key,city,state,region,country
+1,Arlington Heights,Illinois,Central,United States
+2,Aurora,Illinois,Central,United States
+3,Bloomington,Illinois,Central,United States
+4,Bolingbrook,Illinois,Central,United States
+5,Buffalo Grove,Illinois,Central,United States
+6,Carol Stream,Illinois,Central,United States
+7,Champaign,Illinois,Central,United States
+8,Chicago,Illinois,Central,United States
+9,Danville,Illinois,Central,United States
+10,Decatur,Illinois,Central,United States
+11,Des Plaines,Illinois,Central,United States
+12,Elmhurst,Illinois,Central,United States
+13,Evanston,Illinois,Central,United States
+14,Frankfort,Illinois,Central,United States
+15,Freeport,Illinois,Central,United States
+16,Glenview,Illinois,Central,United States
+17,Highland Park,Illinois,Central,United States
+18,Naperville,Illinois,Central,United States
+19,Normal,Illinois,Central,United States
+20,Oak Park,Illinois,Central,United States
+21,Orland Park,Illinois,Central,United States
+22,Oswego,Illinois,Central,United States
+23,Palatine,Illinois,Central,United States
+24,Park Ridge,Illinois,Central,United States
+25,Peoria,Illinois,Central,United States
+26,Quincy,Illinois,Central,United States
+27,Rockford,Illinois,Central,United States
+28,Romeoville,Illinois,Central,United States
+29,Saint Charles,Illinois,Central,United States
+30,Skokie,Illinois,Central,United States
+31,Tinley Park,Illinois,Central,United States
+32,Wheeling,Illinois,Central,United States
+33,Woodstock,Illinois,Central,United States
+34,Bloomington,Indiana,Central,United States
+35,Columbus,Indiana,Central,United States
+36,Elkhart,Indiana,Central,United States
+37,Greenwood,Indiana,Central,United States
+38,Indianapolis,Indiana,Central,United States
+39,La Porte,Indiana,Central,United States
+40,Lafayette,Indiana,Central,United States
+41,Lawrence,Indiana,Central,United States
+42,Mishawaka,Indiana,Central,United States
+43,New Albany,Indiana,Central,United States
+44,New Castle,Indiana,Central,United States
+45,Noblesville,Indiana,Central,United States
+46,Portage,Indiana,Central,United States
+47,Richmond,Indiana,Central,United States
+48,South Bend,Indiana,Central,United States
+49,Burlington,Iowa,Central,United States
+50,Cedar Rapids,Iowa,Central,United States
+51,Des Moines,Iowa,Central,United States
+52,Dubuque,Iowa,Central,United States
+53,Iowa City,Iowa,Central,United States
+54,Marion,Iowa,Central,United States
+55,Urbandale,Iowa,Central,United States
+56,Waterloo,Iowa,Central,United States
+57,Garden City,Kansas,Central,United States
+58,Manhattan,Kansas,Central,United States
+59,Olathe,Kansas,Central,United States
+60,Overland Park,Kansas,Central,United States
+61,Wichita,Kansas,Central,United States
+62,Ann Arbor,Michigan,Central,United States
+63,Canton,Michigan,Central,United States
+64,Dearborn,Michigan,Central,United States
+65,Dearborn Heights,Michigan,Central,United States
+66,Detroit,Michigan,Central,United States
+67,Grand Rapids,Michigan,Central,United States
+68,Holland,Michigan,Central,United States
+69,Jackson,Michigan,Central,United States
+70,Lansing,Michigan,Central,United States
+71,Lincoln Park,Michigan,Central,United States
+72,Midland,Michigan,Central,United States
+73,Mount Pleasant,Michigan,Central,United States
+74,Oak Park,Michigan,Central,United States
+75,Rochester Hills,Michigan,Central,United States
+76,Roseville,Michigan,Central,United States
+77,Royal Oak,Michigan,Central,United States
+78,Saginaw,Michigan,Central,United States
+79,Sterling Heights,Michigan,Central,United States
+80,Taylor,Michigan,Central,United States
+81,Trenton,Michigan,Central,United States
+82,Westland,Michigan,Central,United States
+83,Apple Valley,Minnesota,Central,United States
+84,Coon Rapids,Minnesota,Central,United States
+85,Cottage Grove,Minnesota,Central,United States
+86,Eagan,Minnesota,Central,United States
+87,Lakeville,Minnesota,Central,United States
+88,Maple Grove,Minnesota,Central,United States
+89,Minneapolis,Minnesota,Central,United States
+90,Moorhead,Minnesota,Central,United States
+91,Rochester,Minnesota,Central,United States
+92,Roseville,Minnesota,Central,United States
+93,Saint Cloud,Minnesota,Central,United States
+94,Saint Paul,Minnesota,Central,United States
+95,Woodbury,Minnesota,Central,United States
+96,Columbia,Missouri,Central,United States
+97,Gladstone,Missouri,Central,United States
+98,Independence,Missouri,Central,United States
+99,Jefferson City,Missouri,Central,United States
+100,Kirkwood,Missouri,Central,United States
+101,Saint Charles,Missouri,Central,United States
+102,Saint Louis,Missouri,Central,United States
+103,Saint Peters,Missouri,Central,United States
+104,Springfield,Missouri,Central,United States
+105,Fremont,Nebraska,Central,United States
+106,Grand Island,Nebraska,Central,United States
+107,Norfolk,Nebraska,Central,United States
+108,Omaha,Nebraska,Central,United States
+109,Fargo,North Dakota,Central,United States
+110,Broken Arrow,Oklahoma,Central,United States
+111,Edmond,Oklahoma,Central,United States
+112,Lawton,Oklahoma,Central,United States
+113,Muskogee,Oklahoma,Central,United States
+114,Norman,Oklahoma,Central,United States
+115,Oklahoma City,Oklahoma,Central,United States
+116,Tulsa,Oklahoma,Central,United States
+117,Aberdeen,South Dakota,Central,United States
+118,Rapid City,South Dakota,Central,United States
+119,Sioux Falls,South Dakota,Central,United States
+120,Abilene,Texas,Central,United States
+121,Allen,Texas,Central,United States
+122,Amarillo,Texas,Central,United States
+123,Arlington,Texas,Central,United States
+124,Austin,Texas,Central,United States
+125,Baytown,Texas,Central,United States
+126,Beaumont,Texas,Central,United States
+127,Bedford,Texas,Central,United States
+128,Brownsville,Texas,Central,United States
+129,Bryan,Texas,Central,United States
+130,Carrollton,Texas,Central,United States
+131,Cedar Hill,Texas,Central,United States
+132,College Station,Texas,Central,United States
+133,Conroe,Texas,Central,United States
+134,Coppell,Texas,Central,United States
+135,Corpus Christi,Texas,Central,United States
+136,Dallas,Texas,Central,United States
+137,Deer Park,Texas,Central,United States
+138,Edinburg,Texas,Central,United States
+139,El Paso,Texas,Central,United States
+140,Fort Worth,Texas,Central,United States
+141,Frisco,Texas,Central,United States
+142,Garland,Texas,Central,United States
+143,Grand Prairie,Texas,Central,United States
+144,Grapevine,Texas,Central,United States
+145,Haltom City,Texas,Central,United States
+146,Harlingen,Texas,Central,United States
+147,Houston,Texas,Central,United States
+148,Huntsville,Texas,Central,United States
+149,Irving,Texas,Central,United States
+150,Keller,Texas,Central,United States
+151,La Porte,Texas,Central,United States
+152,Laredo,Texas,Central,United States
+153,League City,Texas,Central,United States
+154,Lubbock,Texas,Central,United States
+155,Mansfield,Texas,Central,United States
+156,Mcallen,Texas,Central,United States
+157,Mesquite,Texas,Central,United States
+158,Missouri City,Texas,Central,United States
+159,Odessa,Texas,Central,United States
+160,Pasadena,Texas,Central,United States
+161,Pearland,Texas,Central,United States
+162,Pharr,Texas,Central,United States
+163,Plano,Texas,Central,United States
+164,Port Arthur,Texas,Central,United States
+165,Richardson,Texas,Central,United States
+166,Round Rock,Texas,Central,United States
+167,San Angelo,Texas,Central,United States
+168,San Antonio,Texas,Central,United States
+169,San Marcos,Texas,Central,United States
+170,Texas City,Texas,Central,United States
+171,The Colony,Texas,Central,United States
+172,Tyler,Texas,Central,United States
+173,Waco,Texas,Central,United States
+174,Appleton,Wisconsin,Central,United States
+175,Eau Claire,Wisconsin,Central,United States
+176,Franklin,Wisconsin,Central,United States
+177,Green Bay,Wisconsin,Central,United States
+178,Kenosha,Wisconsin,Central,United States
+179,La Crosse,Wisconsin,Central,United States
+180,Madison,Wisconsin,Central,United States
+181,Milwaukee,Wisconsin,Central,United States
+182,Sheboygan,Wisconsin,Central,United States
+183,Superior,Wisconsin,Central,United States
+184,Waukesha,Wisconsin,Central,United States
+185,Wausau,Wisconsin,Central,United States
+186,West Allis,Wisconsin,Central,United States
+187,Bristol,Connecticut,East,United States
+188,Danbury,Connecticut,East,United States
+189,Fairfield,Connecticut,East,United States
+190,Manchester,Connecticut,East,United States
+191,Meriden,Connecticut,East,United States
+192,Middletown,Connecticut,East,United States
+193,Milford,Connecticut,East,United States
+194,Norwich,Connecticut,East,United States
+195,Shelton,Connecticut,East,United States
+196,Waterbury,Connecticut,East,United States
+197,Dover,Delaware,East,United States
+198,Newark,Delaware,East,United States
+199,Wilmington,Delaware,East,United States
+200,Washington,District of Columbia,East,United States
+201,Bangor,Maine,East,United States
+202,Lewiston,Maine,East,United States
+203,Baltimore,Maryland,East,United States
+204,Clinton,Maryland,East,United States
+205,Columbia,Maryland,East,United States
+206,Gaithersburg,Maryland,East,United States
+207,Hagerstown,Maryland,East,United States
+208,Laurel,Maryland,East,United States
+209,Rockville,Maryland,East,United States
+210,Andover,Massachusetts,East,United States
+211,Beverly,Massachusetts,East,United States
+212,Cambridge,Massachusetts,East,United States
+213,Everett,Massachusetts,East,United States
+214,Franklin,Massachusetts,East,United States
+215,Holyoke,Massachusetts,East,United States
+216,Lawrence,Massachusetts,East,United States
+217,Leominster,Massachusetts,East,United States
+218,Lowell,Massachusetts,East,United States
+219,Malden,Massachusetts,East,United States
+220,Marlborough,Massachusetts,East,United States
+221,New Bedford,Massachusetts,East,United States
+222,Quincy,Massachusetts,East,United States
+223,Revere,Massachusetts,East,United States
+224,Concord,New Hampshire,East,United States
+225,Dover,New Hampshire,East,United States
+226,Nashua,New Hampshire,East,United States
+227,Atlantic City,New Jersey,East,United States
+228,Bayonne,New Jersey,East,United States
+229,Belleville,New Jersey,East,United States
+230,Bridgeton,New Jersey,East,United States
+231,Clifton,New Jersey,East,United States
+232,East Orange,New Jersey,East,United States
+233,Hackensack,New Jersey,East,United States
+234,Lakewood,New Jersey,East,United States
+235,Linden,New Jersey,East,United States
+236,Morristown,New Jersey,East,United States
+237,New Brunswick,New Jersey,East,United States
+238,Orange,New Jersey,East,United States
+239,Passaic,New Jersey,East,United States
+240,Paterson,New Jersey,East,United States
+241,Perth Amboy,New Jersey,East,United States
+242,Plainfield,New Jersey,East,United States
+243,Vineland,New Jersey,East,United States
+244,Westfield,New Jersey,East,United States
+245,Auburn,New York,East,United States
+246,Buffalo,New York,East,United States
+247,Freeport,New York,East,United States
+248,Hempstead,New York,East,United States
+249,Jamestown,New York,East,United States
+250,Lindenhurst,New York,East,United States
+251,Long Beach,New York,East,United States
+252,Mount Vernon,New York,East,United States
+253,New Rochelle,New York,East,United States
+254,New York City,New York,East,United States
+255,Niagara Falls,New York,East,United States
+256,Oceanside,New York,East,United States
+257,Rochester,New York,East,United States
+258,Rome,New York,East,United States
+259,Troy,New York,East,United States
+260,Utica,New York,East,United States
+261,Watertown,New York,East,United States
+262,Yonkers,New York,East,United States
+263,Akron,Ohio,East,United States
+264,Bowling Green,Ohio,East,United States
+265,Cincinnati,Ohio,East,United States
+266,Cleveland,Ohio,East,United States
+267,Columbus,Ohio,East,United States
+268,Cuyahoga Falls,Ohio,East,United States
+269,Dublin,Ohio,East,United States
+270,Elyria,Ohio,East,United States
+271,Fairfield,Ohio,East,United States
+272,Grove City,Ohio,East,United States
+273,Hamilton,Ohio,East,United States
+274,Kent,Ohio,East,United States
+275,Lakewood,Ohio,East,United States
+276,Lancaster,Ohio,East,United States
+277,Lorain,Ohio,East,United States
+278,Marion,Ohio,East,United States
+279,Mason,Ohio,East,United States
+280,Medina,Ohio,East,United States
+281,Mentor,Ohio,East,United States
+282,Newark,Ohio,East,United States
+283,Parma,Ohio,East,United States
+284,Springfield,Ohio,East,United States
+285,Toledo,Ohio,East,United States
+286,Troy,Ohio,East,United States
+287,Allentown,Pennsylvania,East,United States
+288,Altoona,Pennsylvania,East,United States
+289,Bethlehem,Pennsylvania,East,United States
+290,Chester,Pennsylvania,East,United States
+291,Lancaster,Pennsylvania,East,United States
+292,Philadelphia,Pennsylvania,East,United States
+293,Reading,Pennsylvania,East,United States
+294,York,Pennsylvania,East,United States
+295,Cranston,Rhode Island,East,United States
+296,Providence,Rhode Island,East,United States
+297,Warwick,Rhode Island,East,United States
+298,Woonsocket,Rhode Island,East,United States
+299,Burlington,Vermont,East,United States
+300,Wheeling,West Virginia,East,United States
+301,Auburn,Alabama,South,United States
+302,Decatur,Alabama,South,United States
+303,Florence,Alabama,South,United States
+304,Hoover,Alabama,South,United States
+305,Huntsville,Alabama,South,United States
+306,Mobile,Alabama,South,United States
+307,Montgomery,Alabama,South,United States
+308,Tuscaloosa,Alabama,South,United States
+309,Conway,Arkansas,South,United States
+310,Fayetteville,Arkansas,South,United States
+311,Hot Springs,Arkansas,South,United States
+312,Jonesboro,Arkansas,South,United States
+313,Little Rock,Arkansas,South,United States
+314,Pine Bluff,Arkansas,South,United States
+315,Rogers,Arkansas,South,United States
+316,Springdale,Arkansas,South,United States
+317,Texarkana,Arkansas,South,United States
+318,Apopka,Florida,South,United States
+319,Boca Raton,Florida,South,United States
+320,Boynton Beach,Florida,South,United States
+321,Coral Gables,Florida,South,United States
+322,Coral Springs,Florida,South,United States
+323,Daytona Beach,Florida,South,United States
+324,Delray Beach,Florida,South,United States
+325,Deltona,Florida,South,United States
+326,Fort Lauderdale,Florida,South,United States
+327,Hialeah,Florida,South,United States
+328,Hollywood,Florida,South,United States
+329,Homestead,Florida,South,United States
+330,Jacksonville,Florida,South,United States
+331,Jupiter,Florida,South,United States
+332,Kissimmee,Florida,South,United States
+333,Lakeland,Florida,South,United States
+334,Margate,Florida,South,United States
+335,Melbourne,Florida,South,United States
+336,Miami,Florida,South,United States
+337,Miramar,Florida,South,United States
+338,North Miami,Florida,South,United States
+339,Orlando,Florida,South,United States
+340,Ormond Beach,Florida,South,United States
+341,Palm Coast,Florida,South,United States
+342,Pembroke Pines,Florida,South,United States
+343,Pensacola,Florida,South,United States
+344,Plantation,Florida,South,United States
+345,Pompano Beach,Florida,South,United States
+346,Port Orange,Florida,South,United States
+347,Port Saint Lucie,Florida,South,United States
+348,Saint Petersburg,Florida,South,United States
+349,Sanford,Florida,South,United States
+350,Tallahassee,Florida,South,United States
+351,Tamarac,Florida,South,United States
+352,Tampa,Florida,South,United States
+353,West Palm Beach,Florida,South,United States
+354,Athens,Georgia,South,United States
+355,Atlanta,Georgia,South,United States
+356,Columbus,Georgia,South,United States
+357,East Point,Georgia,South,United States
+358,Macon,Georgia,South,United States
+359,Marietta,Georgia,South,United States
+360,Roswell,Georgia,South,United States
+361,Sandy Springs,Georgia,South,United States
+362,Smyrna,Georgia,South,United States
+363,Warner Robins,Georgia,South,United States
+364,Woodstock,Georgia,South,United States
+365,Bowling Green,Kentucky,South,United States
+366,Florence,Kentucky,South,United States
+367,Georgetown,Kentucky,South,United States
+368,Henderson,Kentucky,South,United States
+369,Louisville,Kentucky,South,United States
+370,Murray,Kentucky,South,United States
+371,Owensboro,Kentucky,South,United States
+372,Richmond,Kentucky,South,United States
+373,Bossier City,Louisiana,South,United States
+374,Kenner,Louisiana,South,United States
+375,Lafayette,Louisiana,South,United States
+376,Lake Charles,Louisiana,South,United States
+377,Monroe,Louisiana,South,United States
+378,Gulfport,Mississippi,South,United States
+379,Hattiesburg,Mississippi,South,United States
+380,Jackson,Mississippi,South,United States
+381,Southaven,Mississippi,South,United States
+382,Asheville,North Carolina,South,United States
+383,Burlington,North Carolina,South,United States
+384,Cary,North Carolina,South,United States
+385,Chapel Hill,North Carolina,South,United States
+386,Charlotte,North Carolina,South,United States
+387,Concord,North Carolina,South,United States
+388,Durham,North Carolina,South,United States
+389,Fayetteville,North Carolina,South,United States
+390,Gastonia,North Carolina,South,United States
+391,Goldsboro,North Carolina,South,United States
+392,Greensboro,North Carolina,South,United States
+393,Greenville,North Carolina,South,United States
+394,Hickory,North Carolina,South,United States
+395,Jacksonville,North Carolina,South,United States
+396,Monroe,North Carolina,South,United States
+397,Raleigh,North Carolina,South,United States
+398,Thomasville,North Carolina,South,United States
+399,Wilmington,North Carolina,South,United States
+400,Wilson,North Carolina,South,United States
+401,Columbia,South Carolina,South,United States
+402,Florence,South Carolina,South,United States
+403,Mount Pleasant,South Carolina,South,United States
+404,North Charleston,South Carolina,South,United States
+405,Rock Hill,South Carolina,South,United States
+406,Summerville,South Carolina,South,United States
+407,Bartlett,Tennessee,South,United States
+408,Bristol,Tennessee,South,United States
+409,Chattanooga,Tennessee,South,United States
+410,Clarksville,Tennessee,South,United States
+411,Columbia,Tennessee,South,United States
+412,Franklin,Tennessee,South,United States
+413,Hendersonville,Tennessee,South,United States
+414,Jackson,Tennessee,South,United States
+415,Johnson City,Tennessee,South,United States
+416,Knoxville,Tennessee,South,United States
+417,Lebanon,Tennessee,South,United States
+418,Memphis,Tennessee,South,United States
+419,Murfreesboro,Tennessee,South,United States
+420,Nashville,Tennessee,South,United States
+421,Smyrna,Tennessee,South,United States
+422,Alexandria,Virginia,South,United States
+423,Arlington,Virginia,South,United States
+424,Charlottesville,Virginia,South,United States
+425,Chesapeake,Virginia,South,United States
+426,Hampton,Virginia,South,United States
+427,Harrisonburg,Virginia,South,United States
+428,Newport News,Virginia,South,United States
+429,Richmond,Virginia,South,United States
+430,Salem,Virginia,South,United States
+431,Springfield,Virginia,South,United States
+432,Suffolk,Virginia,South,United States
+433,Virginia Beach,Virginia,South,United States
+434,Waynesboro,Virginia,South,United States
+435,Avondale,Arizona,West,United States
+436,Bullhead City,Arizona,West,United States
+437,Chandler,Arizona,West,United States
+438,Gilbert,Arizona,West,United States
+439,Glendale,Arizona,West,United States
+440,Mesa,Arizona,West,United States
+441,Peoria,Arizona,West,United States
+442,Phoenix,Arizona,West,United States
+443,Scottsdale,Arizona,West,United States
+444,Sierra Vista,Arizona,West,United States
+445,Tempe,Arizona,West,United States
+446,Tucson,Arizona,West,United States
+447,Yuma,Arizona,West,United States
+448,Anaheim,California,West,United States
+449,Antioch,California,West,United States
+450,Apple Valley,California,West,United States
+451,Bakersfield,California,West,United States
+452,Brentwood,California,West,United States
+453,Burbank,California,West,United States
+454,Camarillo,California,West,United States
+455,Chico,California,West,United States
+456,Chula Vista,California,West,United States
+457,Citrus Heights,California,West,United States
+458,Coachella,California,West,United States
+459,Concord,California,West,United States
+460,Costa Mesa,California,West,United States
+461,Danville,California,West,United States
+462,Davis,California,West,United States
+463,Dublin,California,West,United States
+464,El Cajon,California,West,United States
+465,Encinitas,California,West,United States
+466,Escondido,California,West,United States
+467,Fairfield,California,West,United States
+468,Fresno,California,West,United States
+469,Hesperia,California,West,United States
+470,Huntington Beach,California,West,United States
+471,Inglewood,California,West,United States
+472,La Mesa,California,West,United States
+473,La Quinta,California,West,United States
+474,Laguna Niguel,California,West,United States
+475,Lake Elsinore,California,West,United States
+476,Lake Forest,California,West,United States
+477,Lakewood,California,West,United States
+478,Lancaster,California,West,United States
+479,Lodi,California,West,United States
+480,Long Beach,California,West,United States
+481,Los Angeles,California,West,United States
+482,Manteca,California,West,United States
+483,Mission Viejo,California,West,United States
+484,Modesto,California,West,United States
+485,Montebello,California,West,United States
+486,Moreno Valley,California,West,United States
+487,Morgan Hill,California,West,United States
+488,Murrieta,California,West,United States
+489,Oakland,California,West,United States
+490,Oceanside,California,West,United States
+491,Ontario,California,West,United States
+492,Oxnard,California,West,United States
+493,Pasadena,California,West,United States
+494,Pico Rivera,California,West,United States
+495,Pomona,California,West,United States
+496,Rancho Cucamonga,California,West,United States
+497,Redding,California,West,United States
+498,Redlands,California,West,United States
+499,Redondo Beach,California,West,United States
+500,Redwood City,California,West,United States
+501,Riverside,California,West,United States
+502,Roseville,California,West,United States
+503,Sacramento,California,West,United States
+504,Salinas,California,West,United States
+505,San Bernardino,California,West,United States
+506,San Clemente,California,West,United States
+507,San Diego,California,West,United States
+508,San Francisco,California,West,United States
+509,San Gabriel,California,West,United States
+510,San Jose,California,West,United States
+511,San Luis Obispo,California,West,United States
+512,San Mateo,California,West,United States
+513,Santa Ana,California,West,United States
+514,Santa Barbara,California,West,United States
+515,Santa Clara,California,West,United States
+516,Santa Maria,California,West,United States
+517,Stockton,California,West,United States
+518,Sunnyvale,California,West,United States
+519,Temecula,California,West,United States
+520,Thousand Oaks,California,West,United States
+521,Torrance,California,West,United States
+522,Vacaville,California,West,United States
+523,Vallejo,California,West,United States
+524,Visalia,California,West,United States
+525,Westminster,California,West,United States
+526,Whittier,California,West,United States
+527,Woodland,California,West,United States
+528,Yucaipa,California,West,United States
+529,Arvada,Colorado,West,United States
+530,Aurora,Colorado,West,United States
+531,Broomfield,Colorado,West,United States
+532,Colorado Springs,Colorado,West,United States
+533,Commerce City,Colorado,West,United States
+534,Denver,Colorado,West,United States
+535,Englewood,Colorado,West,United States
+536,Fort Collins,Colorado,West,United States
+537,Greeley,Colorado,West,United States
+538,Littleton,Colorado,West,United States
+539,Longmont,Colorado,West,United States
+540,Louisville,Colorado,West,United States
+541,Loveland,Colorado,West,United States
+542,Parker,Colorado,West,United States
+543,Pueblo,Colorado,West,United States
+544,Thornton,Colorado,West,United States
+545,Boise,Idaho,West,United States
+546,Caldwell,Idaho,West,United States
+547,Lewiston,Idaho,West,United States
+548,Meridian,Idaho,West,United States
+549,Pocatello,Idaho,West,United States
+550,Twin Falls,Idaho,West,United States
+551,Billings,Montana,West,United States
+552,Bozeman,Montana,West,United States
+553,Great Falls,Montana,West,United States
+554,Helena,Montana,West,United States
+555,Missoula,Montana,West,United States
+556,Henderson,Nevada,West,United States
+557,Las Vegas,Nevada,West,United States
+558,North Las Vegas,Nevada,West,United States
+559,Reno,Nevada,West,United States
+560,Sparks,Nevada,West,United States
+561,Albuquerque,New Mexico,West,United States
+562,Carlsbad,New Mexico,West,United States
+563,Clovis,New Mexico,West,United States
+564,Farmington,New Mexico,West,United States
+565,Las Cruces,New Mexico,West,United States
+566,Rio Rancho,New Mexico,West,United States
+567,Santa Fe,New Mexico,West,United States
+568,Eugene,Oregon,West,United States
+569,Gresham,Oregon,West,United States
+570,Hillsboro,Oregon,West,United States
+571,Medford,Oregon,West,United States
+572,Portland,Oregon,West,United States
+573,Redmond,Oregon,West,United States
+574,Salem,Oregon,West,United States
+575,Springfield,Oregon,West,United States
+576,Tigard,Oregon,West,United States
+577,Draper,Utah,West,United States
+578,Layton,Utah,West,United States
+579,Lehi,Utah,West,United States
+580,Logan,Utah,West,United States
+581,Murray,Utah,West,United States
+582,Orem,Utah,West,United States
+583,Pleasant Grove,Utah,West,United States
+584,Provo,Utah,West,United States
+585,Salt Lake City,Utah,West,United States
+586,West Jordan,Utah,West,United States
+587,Auburn,Washington,West,United States
+588,Bellevue,Washington,West,United States
+589,Bellingham,Washington,West,United States
+590,Covington,Washington,West,United States
+591,Des Moines,Washington,West,United States
+592,Edmonds,Washington,West,United States
+593,Everett,Washington,West,United States
+594,Kent,Washington,West,United States
+595,Longview,Washington,West,United States
+596,Marysville,Washington,West,United States
+597,Olympia,Washington,West,United States
+598,Pasco,Washington,West,United States
+599,Redmond,Washington,West,United States
+600,Renton,Washington,West,United States
+601,Seattle,Washington,West,United States
+602,Spokane,Washington,West,United States
+603,Vancouver,Washington,West,United States
+604,Cheyenne,Wyoming,West,United States
